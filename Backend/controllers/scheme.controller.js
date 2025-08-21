@@ -47,7 +47,7 @@ export async function getSchemeBySectorId(req,res,next){
 
 export async function getSchemeBySchemeName(req,res,next){
     try {
-        const data = new getSchemeBySchemeNameDTO(req.body);
+        const data = new getSchemeBySchemeNameDTO(req.query);
         const response = await handleGetSchemeByName(data);
         return res.status(response.statusCode).json(response);
     } catch (error) {

@@ -20,6 +20,7 @@ export async function createUser(req,res,next){
         console.log(data);
 
         const response = await handleCreateUser(data);
+        console.log(response);
         return res.status(response.statusCode).json(response);
 
     }catch(err){
